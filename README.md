@@ -8,6 +8,9 @@ This implementation specifically targets the **Ireland region**, utilizing total
 
 ---
 
+## Data Pipeline
+![System Architecture](assets/1.png)
+
 ## Key Features
 
 * **Load Forecasting:** Predict short-term and day-ahead power consumption patterns for the Irish grid area.
